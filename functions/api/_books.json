@@ -1,0 +1,65 @@
+{
+ "mud-crew-to-the-rescue": {
+  "asin": "B0HNWFLBRX",
+  "asin_by_marketplace": {},
+  "marketplaces": [
+   "ie",
+   "co.uk",
+   "com",
+   "ca",
+   "com.au",
+   "de",
+   "fr",
+   "es",
+   "it",
+   "nl",
+   "pl",
+   "se",
+   "co.jp"
+  ],
+  "fallback": "com"
+ },
+ "mud-crew-saves-christmas-eve": {
+  "asin": "B0HSKH2HJV",
+  "asin_by_marketplace": {},
+  "marketplaces": [
+   "ie",
+   "co.uk",
+   "com",
+   "ca",
+   "de",
+   "fr",
+   "es",
+   "it",
+   "nl",
+   "com.be",
+   "pl",
+   "se",
+   "co.jp"
+  ],
+  "fallback": "com"
+ },
+ "mud-crew-new-year-countdown": {
+  "asin": "B0HTM55BKS",
+  "asin_by_marketplace": {},
+  "marketplaces": [
+   "ie",
+   "co.uk",
+   "com",
+   "ca",
+   "com.au",
+   "de",
+   "fr",
+   "es",
+   "it",
+   "nl",
+   "pl",
+   "se",
+   "com.be",
+   "co.jp",
+   "com.br",
+   "com.mx"
+  ],
+  "fallback": "com"
+ }
+}

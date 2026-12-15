@@ -1,0 +1,27 @@
+# Ported from vercel.json. Pages serves clean URLs + trailing slashes natively (/club -> /club/).
+/book /books/mud-crew-to-the-rescue/ 301
+/book/ /books/mud-crew-to-the-rescue/ 301
+/join /club/ 301
+/join/ /club/ 301
+/welcome /club/ 301
+/welcome/ /club/ 301
+/Club/downloads /club/downloads/ 301
+/Club/downloads/ /club/downloads/ 301
+/Club/Downloads /club/downloads/ 301
+/Club/Downloads/ /club/downloads/ 301
+/Club/DOWNLOADS /club/downloads/ 301
+/Club/DOWNLOADS/ /club/downloads/ 301
+/Club /club/ 301
+/Club/ /club/ 301
+/CLUB/downloads /club/downloads/ 301
+/CLUB/downloads/ /club/downloads/ 301
+/CLUB/Downloads /club/downloads/ 301
+/CLUB/Downloads/ /club/downloads/ 301
+/CLUB/DOWNLOADS /club/downloads/ 301
+/CLUB/DOWNLOADS/ /club/downloads/ 301
+/CLUB /club/ 301
+/CLUB/ /club/ 301
+/club/Downloads /club/downloads/ 301
+/club/Downloads/ /club/downloads/ 301
+/club/DOWNLOADS /club/downloads/ 301
+/club/DOWNLOADS/ /club/downloads/ 301

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /club/downloads/
+Disallow: /christmas/downloads/
+Disallow: /go/
+
+Sitemap: https://postmarkclub.com/sitemap.xml

@@ -1,0 +1,6 @@
+{
+  "_README": "SINGLE SOURCE for the data controller's legal identity. Used by the privacy policy + terms (via _src/build.py, rebuild + redeploy after editing) and by every email footer (api/_lib.js, live on redeploy). Replace the two [[...]] values. company_number is optional (leave empty if not a company).",
+  "LEGAL_NAME": "Token Story Labs Ltd",
+  "POSTAL_ADDRESS": "Block D, Tyrellstown Plaza, Dublin 15, D15 K4PY, Ireland",
+  "COMPANY_NUMBER": "805919"
+}

@@ -1,0 +1,11 @@
+# Ported from vercel.json (applies to static assets; API/go responses set their own headers in code).
+/club/downloads/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+/christmas/downloads/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+/img/*
+  Cache-Control: public, max-age=31536000, immutable
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
